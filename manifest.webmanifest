@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Bangladesh Rickshaw Simulator",
+  "short_name": "রিকশা",
+  "description": "চট্টগ্রামের রাস্তায় রিকশা চালান: ৫৬টি মিশন, দরদাম, পুলিশ, চায়ের দোকান আর চাটগাঁইয়া কথা।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b141b",
+  "theme_color": "#0c1a22",
+  "categories": ["games", "simulation"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "icons/shot-wide.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "আগ্রাবাদে রিকশা" },
+    { "src": "icons/shot-tall.jpg", "sizes": "720x1280", "type": "image/jpeg", "form_factor": "narrow", "label": "ফোনে খেলা" }
+  ]
+}
