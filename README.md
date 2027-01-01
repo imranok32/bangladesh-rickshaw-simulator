@@ -5,26 +5,30 @@ No install, no account — open `index.html` from a web server (or play the host
 
 ![New Market billboard](screenshots/new-market.png)
 
-## What is in the game
+## What is in the game (V6)
 
-- Open-world Chattogram streets: Agrabad, GEC Circle, New Market, Lalkhan Bazar, Patenga Road, Shah Amanat Bridge and more
-- Story missions about a rickshaw driver's daily life: passengers, fare haggling, tea breaks, traffic quarrels, police, rain and Eid trips home
-- Bangla and Chatgaiya voice lines, Bangla signboards and billboards
+- Open-world Chattogram with distinct areas: Agrabad, GEC Circle, New Market, Lalkhan Bazar, Patenga Road, Shah Amanat Bridge and more
+- Story missions about a rickshaw driver's daily life: passengers, fare haggling, traffic quarrels, rain and Eid trips home
+- Living city: NPCs with daily routines, moods and memory; police who warn, chase, radio and signal by hand
+- Tong dokan breaks: the driver stops for tea, smokes, and recovers stamina
+- Shuddho Bangla voice and text throughout, Bangla signboards and billboards
 - Bangladeshi vehicles and street life: CNG, bus, gorur gari, ghorar gari, tea stalls and bazars
-- Selfie camera, photo mode, day/night and weather
-- PWA: installable on phone home screen, auto graphics quality for mobile
+- Selfie camera, photo mode, day/night and weather, upgrades and a daily target
+- Four graphics quality levels for phone and PC
+- PWA: installable on phone home screen
 
 ![Patenga Road](screenshots/patenga.png)
 
 ## How it was made
 
-Built with Claude (Opus) directing the code, in three rounds of graphics work:
+Built with Claude (Opus) directing the code, in rounds of graphics and systems work:
 
 ![1st try, 2nd try, 3rd try](screenshots/graphics-journey.jpg)
 
 1. **1st try** — first open-world build on real Agrabad map data
 2. **2nd try** — full Claude Opus build with story, voice and billboards
 3. **3rd try** — graphics demo pass: better light, skin, wet roads and depth
+4. **V6** — realistic driver and people, NPC/police brains, tong dokan scene, shuddho Bangla voice
 
 ## Run it yourself
 
